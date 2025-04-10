@@ -1,0 +1,11 @@
+thought,expected_sentiment
+"Estoy muy feliz con los resultados",positive
+"Qué día tan horrible",negative
+"No está mal, pero podría mejorar",neutral
+"Me encantó el servicio que recibí",positive
+"Odio cuando las cosas salen mal",negative
+"Es un producto aceptable, sin más",neutral
+"Gracias por tu ayuda, fue excelente",positive
+"Estoy decepcionado con esta situación",negative
+"No tengo una opinión clara al respecto",neutral
+"Todo fue perfecto desde el inicio",positive
